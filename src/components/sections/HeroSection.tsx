@@ -3,6 +3,7 @@ import { ProfilePhoto } from "@/components/ui/ProfilePhoto";
 import { IconBox } from "@/components/ui/IconBox";
 import { sectionMetaIcons } from "@/lib/icons";
 import Link from "next/link";
+import { FiGithub,FiMail,FiArrowRight,FiFolder, FiPhone } from "react-icons/fi";
 import {
   ArrowRight,
   FolderKanban,
@@ -34,7 +35,7 @@ export function HeroSection() {
       <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_auto] lg:items-center">
         <div className="order-2 lg:order-1">
           <p className="mb-3 flex items-center gap-2 text-sm font-medium uppercase tracking-widest text-teal-400">
-            <FolderKanban className="h-4 w-4" aria-hidden />
+            <FiFolder className="h-4 w-4" aria-hidden />
             Portfolio professionnel
           </p>
           <h1 className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -55,7 +56,7 @@ export function HeroSection() {
                 href={`mailto:${email}`}
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-slate-300 transition hover:border-teal-500/40 hover:text-white"
               >
-                <Mail className="h-4 w-4 text-teal-400" aria-hidden />
+                <FiMail className="h-4 w-4 text-teal-400" aria-hidden />
                 Email
               </a>
             </li>
@@ -64,7 +65,7 @@ export function HeroSection() {
                 href={phoneHref}
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-slate-300 transition hover:border-teal-500/40 hover:text-white"
               >
-                <Phone className="h-4 w-4 text-teal-400" aria-hidden />
+                <FiPhone className="h-4 w-4 text-teal-400" aria-hidden />
                 Téléphone
               </a>
             </li>
@@ -76,7 +77,7 @@ export function HeroSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-slate-300 transition hover:border-teal-500/40 hover:text-white"
                 >
-                  <Code className="h-4 w-4 text-teal-400" aria-hidden />
+                  <FiGithub className="h-4 w-4 text-teal-400" aria-hidden />
                   GitHub
                 </a>
               </li>
@@ -89,7 +90,7 @@ export function HeroSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-slate-300 transition hover:border-teal-500/40 hover:text-white"
                 >
-                  <ScanSearch className="h-4 w-4 text-teal-400" aria-hidden />
+                  <FiGithub className="h-4 w-4 text-teal-400" aria-hidden />
                   LinkedIn
                 </a>
               </li>
@@ -101,7 +102,7 @@ export function HeroSection() {
               href="#projets"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-teal-400"
             >
-              <FolderKanban className="h-4 w-4" aria-hidden />
+              <FiFolder className="h-4 w-4" aria-hidden />
               Voir mes projets
             </Link>
             <Link
@@ -109,7 +110,7 @@ export function HeroSection() {
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/5"
             >
               Me contacter
-              <ArrowRight className="h-4 w-4" aria-hidden />
+              <FiArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
 

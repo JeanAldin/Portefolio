@@ -37,7 +37,7 @@ export const skillCategories: SkillCategory[] = [
   {
     id: "frontend",
     label: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript", "React Native", "Flutter"],
+    items: ["React.js", "Next.js" ],
   },
   {
     id: "backend",
@@ -46,20 +46,24 @@ export const skillCategories: SkillCategory[] = [
       "Node.js",
       "NestJS",
       "Spring Boot",
-      "Laravel",
-      "Django",
-      "Symfony",
+      "ASP.NET Core",
+      "Laravel"
     ],
   },
   {
-    id: "data",
-    label: "Data & BI",
-    items: ["Python", "R", "Scikit-learn", "Power BI", "PostGIS", "QGIS"],
+    id: "mobile",
+    label: "Mobile",
+    items: ["Flutter", "React Native "],
+  },
+   {
+    id: "devops",
+    label: "Devops",
+    items: ["Docker", "CI/CD","Github"],
   },
   {
     id: "languages",
     label: "Langages",
-    items: ["JavaScript", "TypeScript", "Java", "Python", "PHP", "R"],
+    items: ["JavaScript", "TypeScript", "Java","C#","Python", "PHP", "R"],
   },
   {
     id: "soft",
@@ -69,12 +73,23 @@ export const skillCategories: SkillCategory[] = [
 ];
 
 export const projects: Project[] = [
+
+ {
+    id: "delivery",
+    title: "Plateforme de bibliothèque en ligne",
+    period: "Septembre 2026",
+    description: " Bibliothèque en ligne.",
+    technologies: ["ASP.NET" , "PostgreSQL"],
+    kind: "project",
+    highlight: true,
+  },
+
   {
     id: "geo-tasks",
     title: "Gestion de tâches géolocalisées",
     period: "Août 2026",
     description: "Application mobile de gestion de tâches avec géolocalisation.",
-    technologies: ["React Native", "NestJS", "PostgreSQL"],
+    technologies: ["Flutter", "NestJS", "PostgreSQL"],
     kind: "project",
     highlight: true,
   },
@@ -83,7 +98,7 @@ export const projects: Project[] = [
     title: "Plateforme de livraison temps réel",
     period: "Juillet 2026",
     description: "Suivi des commandes et livraisons en temps réel.",
-    technologies: ["NestJS", "React", "TypeScript", "PostgreSQL"],
+    technologies: ["Spring Boot", "React", "PostgreSQL"],
     kind: "project",
     highlight: true,
   },
@@ -123,6 +138,14 @@ export const projects: Project[] = [
   },
   {
     id: "sneakers",
+    title: "vente de nourriture en ligne",
+    period: "Juin 2025",
+    description: "Application web de vente de nourriture en ligne.",
+    technologies: ["ASP.NET", "Next.js" , "SQL Server"],
+    kind: "project",
+  },
+  {
+    id: "sneakers",
     title: "Vente de baskets en ligne",
     period: "Mai 2025",
     description: "Boutique en ligne full stack.",
@@ -134,7 +157,7 @@ export const projects: Project[] = [
     title: "Gestion vente d'électroménager",
     period: "Octobre 2024",
     description: "Application web de gestion commerciale.",
-    technologies: ["Django", "React.js", "PostgreSQL"],
+    technologies: ["ASP.NET", "React.js", "PostgreSQL"],
     kind: "project",
   },
   {
@@ -173,7 +196,7 @@ export const projects: Project[] = [
     title: "Gestion de location de salles",
     period: "Avril 2024",
     description: "Application web avec API GraphQL.",
-    technologies: ["Node.js", "AngularJS", "GraphQL", "PostgreSQL"],
+    technologies: ["Node.js", "AngularJS", "CSS","GraphQL", "PostgreSQL"],
     kind: "project",
   },
   {
@@ -182,7 +205,7 @@ export const projects: Project[] = [
     period: "Juillet – Août 2023",
     description:
       "Stage au Port Autonome de Toamasina : gestion et facturation P.A.C.T.",
-    technologies: ["React.js", "Node.js", "MySQL"],
+    technologies: ["React.js", "CSS","Node.js", "MySQL"],
     kind: "internship",
   },
   {
@@ -197,76 +220,95 @@ export const projects: Project[] = [
 
 export const trainings: Training[] = [
   {
-    id: "udemy-react-laravel",
+    id: "Coursera-backend-ASP.Net",
     year: 2026,
-    title: "React Js A-Z avec Laravel",
-    provider: "Udemy",
+    title: "Développement Backend avec ASP.Net ",
+    provider: "Coursera",
+    link:"https://coursera.org/verify/07PABWP4Z7YN"
   },
   {
     id: "oc-next",
     year: 2026,
-    title: "Création d'une application React avec Next.js",
-    provider: "OpenClassrooms",
+    title: "Introduction au développement agile et à Scrum",
+    provider: "Coursera",
+    link:"https://coursera.org/verify/C9U4RO3AVX0X"
+  },
+  {
+    id: "oc-next",
+    year: 2026,
+    title: "Développement Front-End avec React",
+    provider: "Coursera",
+    link:"https://coursera.org/verify/55SMGEV1XJE0"
   },
   {
     id: "oc-powerbi-dash",
     year: 2025,
     title: "Réalisation de Dashboards avec Power BI",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-dax",
     year: 2025,
     title: "Utilisation de DAX dans Power BI",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-ml",
     year: 2025,
     title: "Initiation au Machine Learning Engineering",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "udemy-react-ts",
     year: 2024,
     title: "React et TypeScript",
     provider: "Udemy",
+    link:""
   },
   {
     id: "oc-nest",
     year: 2024,
     title: "Backend avec Node.js et NestJS",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-spring",
     year: 2024,
     title: "Application Java avec Spring Boot",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-symfony",
     year: 2023,
     title: "API REST avec Symfony",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-js",
     year: 2023,
     title: "Programmation JavaScript",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "oc-js-dynamic",
     year: 2023,
     title: "Pages web dynamiques avec JavaScript",
     provider: "OpenClassrooms",
+    link:""
   },
   {
     id: "cnela-en",
     year: 2023,
     title: "Formation en anglais",
     provider: "CNELA Toamasina",
+    link:""
   },
 ];
 
@@ -309,7 +351,7 @@ export const interests: Interest[] = [
   { id: "games", text: "Échecs et poker en ligne" },
 ];
 
-/** Technologies uniques pour le filtre dynamique des projets */
+ 
 export function getAllTechnologies(items: Project[]): string[] {
   const set = new Set<string>();
   for (const p of items) {

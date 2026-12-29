@@ -16,6 +16,8 @@ import {
   Sparkles,
   Trophy,
   UserRound,
+  TabletSmartphone,
+  Workflow
 } from "lucide-react";
 import type { ProjectKind } from "@/types/profile";
 
@@ -25,6 +27,8 @@ export const skillCategoryIcons: Record<string, LucideIcon> = {
   data: BarChart3,
   languages: Code2,
   soft: Globe,
+  mobile:TabletSmartphone,
+  devops:Workflow
 };
 
 export const projectKindIcons: Record<ProjectKind, LucideIcon> = {

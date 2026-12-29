@@ -47,6 +47,7 @@ export interface Training {
   year: number;
   title: string;
   provider: string;
+  link?:string
 }
 
 export interface Education {
