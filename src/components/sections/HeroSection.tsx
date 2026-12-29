@@ -117,12 +117,12 @@ export function HeroSection() {
           <dl className="mt-10 grid gap-4 sm:grid-cols-2">
             <div className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <IconBox icon={sectionMetaIcons.experience} />
-              <div>
+           {  /*  <div>
                 <dt className="text-xs uppercase tracking-wide text-slate-500">Expérience</dt>
                 <dd className="mt-1 text-lg font-semibold text-white">
                   {profile.yearsOfExperience}
                 </dd>
-              </div>
+              </div> */}
             </div>
             <div className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <IconBox icon={sectionMetaIcons.specialty} />

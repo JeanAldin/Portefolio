@@ -5,6 +5,7 @@ import { IconBox } from "@/components/ui/IconBox";
 import { skillCategoryIcons } from "@/lib/icons";
 import { Layers } from "lucide-react";
 
+
 export function SkillsSection() {
   return (
     <section id="competences" className="scroll-mt-28 py-16 sm:py-20">
