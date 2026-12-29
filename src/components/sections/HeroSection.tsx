@@ -120,7 +120,7 @@ export function HeroSection() {
               <div>
                 <dt className="text-xs uppercase tracking-wide text-slate-500">Expérience</dt>
                 <dd className="mt-1 text-lg font-semibold text-white">
-                  {profile.yearsOfExperience}+ ans
+                  {profile.yearsOfExperience}
                 </dd>
               </div>
             </div>
