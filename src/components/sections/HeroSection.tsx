@@ -4,8 +4,7 @@ import { IconBox } from "@/components/ui/IconBox";
 import { sectionMetaIcons } from "@/lib/icons";
 import Link from "next/link";
 import { Briefcase } from "lucide-react";
-import { FiArrowRight, FiFolder, FiGithub, FiLinkedin, FiMail, FiPhone } from "react-icons/fi";
-
+import { FiDownload, FiFolder, FiGithub, FiLinkedin, FiMail, FiPhone } from "react-icons/fi";
 export function HeroSection() {
   const initials = `${profile.firstName.charAt(0)}${profile.lastName.charAt(0)}`;
   const { email, phoneHref, github, linkedin } = profile.contact;
@@ -99,13 +98,17 @@ export function HeroSection() {
               <FiFolder className="h-4 w-4" aria-hidden />
               Voir mes projets
             </Link>
-            <Link
-              href="#contact"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/5"
-            >
-              Me contacter
-              <FiArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
+             <a
+  href="/cv/CV Jean Aldin_merged.pdf"
+  download="CV Jean Aldin_merged.pdf"
+  className="group inline-flex items-center justify-center gap-2 rounded-xl border border-teal-500/30 bg-teal-500/[0.06] px-5 py-3 text-sm font-semibold text-teal-300 transition hover:border-teal-400 hover:bg-teal-500/15 hover:text-white hover:shadow-lg hover:shadow-teal-500/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400"
+>
+  <FiDownload
+    className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
+    aria-hidden
+  />
+  Télécharger mon CV
+</a>
           </div>
 
           <dl className="mt-10 grid gap-4 sm:grid-cols-2">

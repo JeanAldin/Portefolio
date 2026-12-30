@@ -150,6 +150,14 @@ export const projects: Project[] = [
     kind: "project",
   },
   {
+    id: "ecommerce-Livraison",
+    title: "E-commerce  et Livraison",
+    period: "Mars 2026",
+    description: "application web d’e-commerce et application mobile .",
+    technologies: ["ASP.NET ", "React", "PostgreSQL",".NET MAUI"],
+    kind: "project",
+  },
+  {
     id: "ecommerce-mobile",
     title: "E-commerce mobile",
     period: "Décembre 2025",
