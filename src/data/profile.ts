@@ -154,7 +154,7 @@ export const projects: Project[] = [
     title: "E-commerce  et Livraison",
     period: "Mars 2026",
     description: "application web d’e-commerce et application mobile .",
-    technologies: ["ASP.NET ", "React", "PostgreSQL",".NET MAUI"],
+    technologies: ["ASP.NET", "React", "PostgreSQL",".NET MAUI"],
     kind: "project",
   },
   {
@@ -195,7 +195,7 @@ export const projects: Project[] = [
     title: "Gestion vente d'électroménager",
     period: "Octobre 2024",
     description: "Application web de gestion commerciale.",
-    technologies: ["ASP.NET", "React.js", "PostgreSQL"],
+    technologies: ["ASP.NET", "React", "PostgreSQL"],
     kind: "project",
   },
   {
@@ -215,7 +215,7 @@ export const projects: Project[] = [
     description: "Site e-commerce et application mobile de livraison.",
     technologies: [
       "Spring Boot",
-      "React (Vite)",
+      "React",
       "PostgreSQL",
       "React Native",
     ],
@@ -243,7 +243,7 @@ export const projects: Project[] = [
     period: "Juillet – Août 2023",
     description:
       "Stage au Port Autonome de Toamasina : gestion et facturation P.A.C.T.",
-    technologies: ["React.js", "CSS","Node.js", "MySQL"],
+    technologies: ["React", "CSS","Node.js", "MySQL"],
     kind: "internship",
   },
   {

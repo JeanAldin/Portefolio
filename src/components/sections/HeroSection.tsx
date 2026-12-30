@@ -2,6 +2,7 @@ import { profile } from "@/data/profile";
 import { ProfilePhoto } from "@/components/ui/ProfilePhoto";
 import { IconBox } from "@/components/ui/IconBox";
 import { sectionMetaIcons } from "@/lib/icons";
+import { SpecialtyCard } from "@/components/ui/SpecialtyCard";
 import Link from "next/link";
 import { Briefcase } from "lucide-react";
 import { FiDownload, FiFolder, FiGithub, FiLinkedin, FiMail, FiPhone } from "react-icons/fi";
@@ -112,14 +113,7 @@ export function HeroSection() {
           </div>
 
           <dl className="mt-10 grid gap-4 sm:grid-cols-2">
-            <div className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
-              <IconBox icon={sectionMetaIcons.specialty} />
-              <div>
-                <dt className="text-xs uppercase tracking-wide text-slate-500">Spécialité</dt>
-                <dd className="mt-1 text-lg font-semibold text-white">Full Stack & Mobile</dd>
-              </div>
-            </div>
-
+            <SpecialtyCard />
             <div className="flex gap-4 rounded-2xl border border-teal-500/30 bg-teal-500/[0.06] p-4">
               <IconBox icon={Briefcase} />
               <div>
