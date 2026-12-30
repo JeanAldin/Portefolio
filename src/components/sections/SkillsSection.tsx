@@ -20,8 +20,8 @@ export function SkillsSection() {
         <SectionTitle
           id="competences-title"
           eyebrow="Expertise"
-          title="Compétences informatiques"
-          description="Stack web, mobile, backend, data et conception d'APIs REST."
+          title="Mes compétences"
+          description="Compétences techniques, technologies de développement, outils informatiques et langues parlées."
         />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

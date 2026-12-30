@@ -15,7 +15,7 @@ export const profile: Profile = {
   fullName: "ROJONDRIANARIVOLA Jean Aldin",
   title: "Développeur Full Stack",
   tagline:
-    "Plus de 4 ans d'expérience — web et mobile ",
+    "Plus de 4 ans de pratique en développement web et mobile,animé par la passion de créer des solutions innovantes et performantes.",
  
   photoSrc: "/images/Rojo.JPG",
   contact: {
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     id: "sneakers",
     title: "Vente de baskets en ligne",
     period: "Mai 2025",
-    description: "Boutique en ligne full stack.",
+    description: "Boutique en ligne de vente de baskets.",
     technologies: ["NestJS", "Next.js", "PostgreSQL"],
     kind: "project",
   },
