@@ -3,14 +3,8 @@ import { ProfilePhoto } from "@/components/ui/ProfilePhoto";
 import { IconBox } from "@/components/ui/IconBox";
 import { sectionMetaIcons } from "@/lib/icons";
 import Link from "next/link";
-import { FiGithub,FiMail,FiArrowRight,FiFolder, FiPhone } from "react-icons/fi";
-import {
-  ArrowRight,
-  FolderKanban,
-  Code, ScanSearch,
-  Mail,
-  Phone,
-} from "lucide-react";
+import { Briefcase } from "lucide-react";
+import { FiArrowRight, FiFolder, FiGithub, FiLinkedin, FiMail, FiPhone } from "react-icons/fi";
 
 export function HeroSection() {
   const initials = `${profile.firstName.charAt(0)}${profile.lastName.charAt(0)}`;
@@ -90,7 +84,7 @@ export function HeroSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-sm text-slate-300 transition hover:border-teal-500/40 hover:text-white"
                 >
-                  <FiGithub className="h-4 w-4 text-teal-400" aria-hidden />
+                  <FiLinkedin className="h-4 w-4 text-teal-400" aria-hidden />
                   LinkedIn
                 </a>
               </li>
@@ -115,22 +109,29 @@ export function HeroSection() {
           </div>
 
           <dl className="mt-10 grid gap-4 sm:grid-cols-2">
-              {  /*<div className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
-              <IconBox icon={sectionMetaIcons.experience} />
-              
-           <div>
-                <dt className="text-xs uppercase tracking-wide text-slate-500">Expérience</dt>
-                <dd className="mt-1 text-lg font-semibold text-white">
-                  {profile.yearsOfExperience}
-                </dd>
-              </div>
-            </div> */}
             <div className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <IconBox icon={sectionMetaIcons.specialty} />
               <div>
                 <dt className="text-xs uppercase tracking-wide text-slate-500">Spécialité</dt>
-                <dd className="mt-1 text-lg font-semibold text-white">
-                  Full Stack & Mobile
+                <dd className="mt-1 text-lg font-semibold text-white">Full Stack & Mobile</dd>
+              </div>
+            </div>
+
+            <div className="flex gap-4 rounded-2xl border border-teal-500/30 bg-teal-500/[0.06] p-4">
+              <IconBox icon={Briefcase} />
+              <div>
+                <dt className="flex items-center gap-2 text-xs uppercase tracking-wide text-teal-400">
+                  <span className="relative flex h-2 w-2" aria-hidden>
+                    <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 motion-safe:animate-ping" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+                  </span>
+                  Disponibilité
+                </dt>
+                <dd className="mt-1">
+                  <span className="block text-lg font-semibold text-white">CDI · CDD · Freelance</span>
+                  <span className="mt-1 block text-sm text-slate-400">
+                    Prêt à m’investir dans de nouvelles opportunités.
+                  </span>
                 </dd>
               </div>
             </div>
