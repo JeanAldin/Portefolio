@@ -4,9 +4,10 @@ import type {
   PersonalTrait,
   Profile,
   Project,
-  SkillCategory,
+ 
   Training,
 } from "@/types/profile";
+import { SkillCategorys } from "@/types/skills";
 
 export const profile: Profile = {
   firstName: "Jean Aldin",
@@ -32,43 +33,72 @@ export const profile: Profile = {
   },
   yearsOfExperience: 4,
 };
+ 
 
-export const skillCategories: SkillCategory[] = [
+
+export const skillCategories: SkillCategorys[] = [
   {
     id: "frontend",
     label: "Frontend",
-    items: ["React.js", "Next.js" ],
+    indicator: "bar",
+    items: [
+      { name: "React.js", level: "maitrise-avancee" },
+      { name: "Next.js", level: "maitrise-avancee" },
+    ],
   },
   {
     id: "backend",
     label: "Backend",
+    indicator: "bar",
     items: [
-      "Node.js",
-      "NestJS",
-      "Spring Boot",
-      "ASP.NET Core",
-      "Laravel"
+      { name: "Node.js", level: "maitrise-avancee" },
+      { name: "NestJS", level: "maitrise-avancee" },
+      { name: "Spring Boot", level: "maitrise" },
+      { name: "ASP.NET Core", level: "maitrise" },
+      { name: "Laravel", level: "maitrise" },
     ],
   },
   {
     id: "mobile",
     label: "Mobile",
-    items: ["Flutter", "React Native "],
+    indicator: "bar",
+    items: [
+      { name: "Flutter", level: "pratique" },
+      { name: "React Native", level: "pratique" },
+    ],
   },
-   {
+  {
     id: "devops",
-    label: "Devops",
-    items: ["Docker", "CI/CD","Github"],
+    label: "DevOps",
+    indicator: "bar",
+    items: [
+      { name: "Docker", level: "notions" },
+      { name: "CI/CD", level: "notions" },
+      { name: "GitHub", level: "maitrise" },
+    ],
   },
   {
     id: "languages",
     label: "Langages",
-    items: ["JavaScript", "TypeScript", "Java","C#","Python", "PHP", "R"],
+    indicator: "bar",
+    items: [
+      { name: "JavaScript", level: "maitrise-avancee" },
+      { name: "TypeScript", level: "maitrise-avancee" },
+      { name: "Java", level: "pratique" },
+      { name: "C#", level: "pratique" },
+      { name: "Python", level: "pratique" },
+      { name: "PHP", level: "pratique" },
+      { name: "R", level: "notions" }, // à ajuster : absent du texte du CV
+    ],
   },
   {
     id: "soft",
     label: "Langues",
-    items: ["Français (courant)", "Anglais technique"],
+    indicator: "dots",
+    items: [
+      { name: "Français", level: "maitrise" },
+      { name: "Anglais technique", level: "pratique" },
+    ],
   },
 ];
 
