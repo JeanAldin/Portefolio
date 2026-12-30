@@ -105,7 +105,7 @@ export const skillCategories: SkillCategorys[] = [
 export const projects: Project[] = [
 
  {
-    id: "delivery",
+    id: "biblo",
     title: "Plateforme de bibliothèque en ligne",
     period: "Septembre 2026",
     description: " Bibliothèque en ligne.",
@@ -167,7 +167,7 @@ export const projects: Project[] = [
     highlight: true,
   },
   {
-    id: "sneakers",
+    id: "food",
     title: "vente de nourriture en ligne",
     period: "Juin 2025",
     description: "Application web de vente de nourriture en ligne.",
